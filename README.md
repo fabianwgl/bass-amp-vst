@@ -3,6 +3,8 @@
 Private macOS VST3 bass-amplifier prototype with five amp profiles, four cabinet responses,
 tracking/mix quality modes, seven style presets, and a dark-vintage interface.
 
+![Bass Amp Prototype interface](docs/bass-amp-prototype.jpg)
+
 ## Build and test
 
 Requirements: macOS 13+, Xcode, CMake, and network access for the pinned JUCE dependency.
