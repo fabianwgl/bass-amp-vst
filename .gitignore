@@ -1,0 +1,17 @@
+# Build and generated test output
+build/
+test-renders/
+cmake-build-*/
+CMakeUserPresets.json
+
+# macOS and IDE state
+.DS_Store
+.idea/
+.vscode/
+*.xcuserstate
+xcuserdata/
+
+# Compiled audio plug-ins and applications
+*.app/
+*.component/
+*.vst3/
